@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+@font-face{
+    font-family: "Punk";
+    src: url(./font/PunkTypewriter.otf);
+    }
+
+html{
+    font-family: "Punk";
+    font-size: 24px;
+}
+
+header, footer{
+    background-color: #ffdc00;
+    height: 15vh;
+}
+
+.pixel {
+    background-color: #800030;
+    width: 500px;
+    height: 420px;
+    margin: 10px auto;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px dashed #100030;
+}
+
+.rem {
+    background-color: #3d9970;
+    width: 31.25rem;
+    height: 21.875rem;
+    margin: 0.625rem auto;
+    padding: 1.5625rem;
+    border-radius: 1.25rem;
+    border: 1px dashed #100030;
+}
+
+.em {
+    background-color: #002f3f;
+    width: 31.25em;
+    height: 21.875em;
+    margin: 0.625em auto;
+    padding: 1.5625em;
+    border-radius: 1.25em;
+    border: 1px dashed #100030;
+}
+
+img{
+    width: 100%;
+}
+
+.image{
+    width: 40%;
+    margin: 1in auto;
+    padding: 40px;
+    background-color: #6a0dad;
+    border: 3px dashed #100030;
+}
